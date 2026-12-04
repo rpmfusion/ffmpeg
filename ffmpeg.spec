@@ -31,7 +31,7 @@
 
 Summary:        Digital VCR and streaming server
 Name:           ffmpeg
-Version:        4.4.8
+Version:        4.4.9
 Release:        1%{?dist}
 License:        %{ffmpeg_license}
 URL:            https://ffmpeg.org/
@@ -375,6 +375,9 @@ install -pm755 tools/qt-faststart %{buildroot}%{_bindir}
 
 
 %changelog
+* Fri Dec 04 2026 Nicolas Chauvet <kwizart@gmail.com> - 4.4.9-1
+- Update to 4.4.9
+
 * Mon Jun 22 2026 Nicolas Chauvet <kwizart@gmail.com> - 4.4.8-1
 - Update to 4.4.8
 
