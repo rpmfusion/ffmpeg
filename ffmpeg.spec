@@ -149,6 +149,8 @@ Patch0:         ffmpeg-chromium.patch
 Patch1:         ffmpeg-allow-fdk-aac-free.patch
 # Allow decklink
 Patch2:         ffmpeg-allow-decklink.patch
+# Fix for Vulkan header change
+Patch3:         https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26659.patch#/ffmpeg-fix-vulkan-header.patch
 Conflicts:      %{name}-free
 Provides:       %{name}-bin = %{version}-%{release}
 Requires:       %{name}-libs%{?_isa} = %{version}-%{release}
@@ -853,8 +855,8 @@ cp -pa %{buildroot}%{_libdir}/libavcodec.so.* \
 
 
 %changelog
-* Mon Dec 21 2026 Nicolas Chauvet <kwizart@gmail.com> - 9.1-3
-- rebuilt
+* Sun Dec 20 2026 Richard Shaw <hobbes1069@gmail.com> - 9.0.3-3
+- Add patch for change in Vulkan header.
 
 * Fri Dec 18 2026 Leigh Scott <leigh123linux@gmail.com> - 9.1-2
 - rebuilt
