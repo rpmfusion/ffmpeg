@@ -1,0 +1,32 @@
+From ef28c9bbe927fdfaf26b722f2786a65b5660b539 Mon Sep 17 00:00:00 2001
+From: Rufine777 <ajultm48@gmail.com>
+Date: Sun, 6 Dec 2026 11:28:54 +0530
+Subject: [PATCH] avutil/hwcontext_vulkan: build with Vulkan-Headers 1.4.370
+
+Vulkan-Headers 1.4.370 removed the portability subset extension name macro, causing the Vulkan hwcontext to fail to compile. Define the unchanged extension name when the headers do not provide it, preserving optional portability subset detection with both old and new headers.
+
+Refs #26636
+
+Signed-off-by: Rufine777 <ajultm48@gmail.com>
+---
+ libavutil/hwcontext_vulkan.c | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/libavutil/hwcontext_vulkan.c b/libavutil/hwcontext_vulkan.c
+index 2c9a9cfcfb3..e0d1c9cb7a7 100644
+--- a/libavutil/hwcontext_vulkan.c
++++ b/libavutil/hwcontext_vulkan.c
+@@ -73,6 +73,10 @@
+ #define CHECK_CU(x) FF_CUDA_CHECK_DL(cuda_cu, cu, x)
+ #endif
+ 
++#ifndef VK_KHR_PORTABILITY_SUBSET_EXTENSION_NAME
++#define VK_KHR_PORTABILITY_SUBSET_EXTENSION_NAME "VK_KHR_portability_subset"
++#endif
++
+ typedef struct VulkanDeviceFeatures {
+     VkPhysicalDeviceFeatures2 device;
+ 
+-- 
+2.54.1
+
