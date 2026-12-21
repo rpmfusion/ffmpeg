@@ -250,11 +250,7 @@ BuildRequires:  pkgconfig(lc3)
 BuildRequires:  libmodplug-devel
 BuildRequires:  libmysofa-devel
 %if %{with openh264}
-%if 0%{?fedora} && 0%{?fedora} > 39
 BuildRequires: noopenh264-devel
-%else
-BuildRequires: openh264-devel
-%endif
 %endif
 BuildRequires:  libopenmpt-devel
 %if %{with placebo}
