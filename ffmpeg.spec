@@ -64,6 +64,7 @@
 %bcond gmp 1
 %bcond ieee1394 1
 %bcond ilbc 1
+%bcond lc3 1
 %bcond libaribb24 1
 %bcond libaribcaption 1
 %bcond libklvanc 1
@@ -82,7 +83,6 @@
 %bcond xeve 1
 %bcond zmq 1
 %if 0%{?fedora}
-%bcond lc3 1
 %bcond placebo 1
 %endif
 %endif
