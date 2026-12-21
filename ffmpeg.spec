@@ -113,10 +113,6 @@
 %global cuda_ldflags $(pkg-config --libs cuda-%{_cuda_version})
 %endif
 
-%if %{with rpi}
-ExclusiveArch: armv7hnl
-%endif
-
 %if %{without gpl}
 %global lesser L
 %endif
