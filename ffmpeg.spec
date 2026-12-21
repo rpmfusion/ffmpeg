@@ -132,7 +132,7 @@ ExclusiveArch: armv7hnl
 Summary:        Digital VCR and streaming server
 Name:           ffmpeg%{?flavor}
 Version:        9.1
-Release:        2%{?dist}
+Release:        3%{?dist}
 License:        %{ffmpeg_license}
 URL:            https://ffmpeg.org/
 %if 0%{?date}
@@ -853,6 +853,9 @@ cp -pa %{buildroot}%{_libdir}/libavcodec.so.* \
 
 
 %changelog
+* Mon Dec 21 2026 Nicolas Chauvet <kwizart@gmail.com> - 9.1-3
+- rebuilt
+
 * Fri Dec 18 2026 Leigh Scott <leigh123linux@gmail.com> - 9.1-2
 - rebuilt
 
