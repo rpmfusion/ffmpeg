@@ -347,6 +347,7 @@ BuildRequires: snappy-devel
 %endif
 BuildRequires:  soxr-devel
 BuildRequires:  speex-devel
+BuildRequires:  spirv-headers-devel
 BuildRequires:  pkgconfig(srt)
 %if %{with svtav1}
 BuildRequires: svt-av1-devel >= 0.9.0
