@@ -126,7 +126,7 @@
 Summary:        Digital VCR and streaming server
 Name:           ffmpeg%{?flavor}
 Version:        9.1
-Release:        3%{?dist}
+Release:        4%{?dist}
 License:        %{ffmpeg_license}
 URL:            https://ffmpeg.org/
 %if 0%{?date}
@@ -841,6 +841,9 @@ cp -pa %{buildroot}%{_libdir}/libavcodec.so.* \
 
 
 %changelog
+* Mon Dec 21 2026 Nicolas Chauvet <kwizart@gmail.com> - 9.1-4
+- Clean-up BR
+
 * Sun Dec 20 2026 Richard Shaw <hobbes1069@gmail.com> - 9.0.3-3
 - Add patch for change in Vulkan header.
 
