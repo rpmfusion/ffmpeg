@@ -21,8 +21,6 @@
 
 # The Raspberry Pi build implies these
 %if %{with rpi}
-%bcond omx 1
-%bcond omx_rpi 1
 %bcond mmal 1
 %endif
 
@@ -310,9 +308,6 @@ BuildRequires: nv-codec-headers13.0
 %endif
 %if %{with amr}
 BuildRequires: opencore-amr-devel vo-amrwbenc-devel
-%endif
-%if %{with omx}
-BuildRequires: libomxil-bellagio-devel
 %endif
 BuildRequires:  libxcb-devel
 BuildRequires:  libxml2-devel
@@ -617,12 +612,6 @@ export LDFLAGS+=' -Wl,-z,notext'
 %endif
 %if %{with nvenc}
     --enable-nvenc --enable-nvdec \
-%endif
-%if %{with omx}
-    --enable-omx \
-%endif
-%if %{with omx_rpi}
-    --enable-omx-rpi \
 %endif
 %if %{with openal}
     --enable-openal \
