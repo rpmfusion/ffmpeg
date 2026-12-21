@@ -300,7 +300,11 @@ BuildRequires: netcdf-devel
 BuildRequires: raspberrypi-vc-devel
 %endif
 %if %{with nvenc}
+%if 0%{?fedora} >= 45
 BuildRequires: nv-codec-headers13.0
+%else
+BuildRequires: nv-codec-headers
+%endif
 %endif
 %if %{with amr}
 BuildRequires: opencore-amr-devel vo-amrwbenc-devel
