@@ -93,6 +93,11 @@
 %bcond vpl 1
 %endif
 
+%ifarch s390 s390x riscv64
+%bcond ieee1394 0
+%bcond ffnvcodec 0
+%endif
+
 # Cuda and others are only available on some arches
 %global cuda_arches x86_64 aarch64
 
